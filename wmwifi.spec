@@ -11,6 +11,11 @@ Source:		http://digitalssg.net/debian/%{name}-%{version}.tar.bz2
 URL:		https://wmwifi.digitalssg.net/
 License:	GPLv2+
 Group:		Graphical desktop/WindowMaker
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(xpm)
 BuildRequires:	pkgconfig(xext)
 BuildRequires:	pkgconfig(x11)
