@@ -1,6 +1,6 @@
 %define name	wmwifi
 %define version	0.6
-%define release  13
+%define release  14
 
 Name: 	 	%{name}
 Summary: 	Wireless network monitor for WindowMaker
@@ -8,7 +8,7 @@ Version: 	%{version}
 Release: 	%{release}
 
 Source:		http://digitalssg.net/debian/%{name}-%{version}.tar.bz2
-URL:		https://wmwifi.digitalssg.net/
+URL:		https://www.dockapps.net/wmwifi
 License:	GPLv2+
 Group:		Graphical desktop/WindowMaker
 BuildRequires:	autoconf
